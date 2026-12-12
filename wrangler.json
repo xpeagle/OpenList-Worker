@@ -5,14 +5,19 @@
     "iconv-lite": "./src/backend/drivers/ftp/iconv-stub.ts"
   },
   "compatibility_date": "2026-08-04",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "workers_dev": true,
   "preview_urls": false,
   "keep_vars": true,
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/index.html"]
+    "run_worker_first": [
+      "/",
+      "/index.html"
+    ]
   },
   "vars": {
     "ENVIRONMENT": "production",
@@ -20,5 +25,15 @@
     "DB_DRIVER": "auto",
     "DB_CIPHER": "none"
   },
-  "kv_namespaces": [{ "binding": "KV" }]
+  "kv_namespaces": [
+    {
+      "binding": "KV"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "list1.xpdy.eu.cc",
+      "custom_domain": true
+    }
+  ]
 }
